@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Asynchronous FIFO"
-  author:       "Bala shanmukh sarath sanjay shashidhar.s eleena mohapatra"
+  author:       "Bala shanmukh sarath sanjay shashidhar.s Nandhitha Dharshini K eleena mohapatra"
   discord:      "bala699"
   description:  "8-bit 16-depth Async FIFO"
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
